@@ -2,6 +2,20 @@
 
 Magic Hotkeys helps artists use their tablets more effectively by turning a compatible Android phone into a customizable Bluetooth keyboard pad. It is not limited to drawing software: use it with video editors and any other app that accepts keyboard shortcuts.
 
+## Screenshots
+
+### Control pad and Quick Setup
+
+<img src="screenshots/control-pad-quick-setup.jpg" alt="Magic Hotkeys control pad with Quick Setup appearance controls" width="900">
+
+### Control pad settings
+
+<img src="screenshots/control-pad-settings.jpg" alt="Magic Hotkeys control pad and layout settings" width="900">
+
+### Full-screen control pad
+
+<img src="screenshots/fullscreen-control-pad.jpg" alt="Magic Hotkeys control pad in full-screen mode" width="900">
+
 ## Version 1.0.0
 
 The ready-to-install Android APK is in [`release/Magic-Hotkeys-1.0.0.apk`](release/Magic-Hotkeys-1.0.0.apk). This is a debug APK for direct installation, not a Play Store release.
